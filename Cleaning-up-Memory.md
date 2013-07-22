@@ -2,6 +2,8 @@ Because SketchUp's Ruby API environment is persistent throughout the application
 
 SKUI windows can release it's references so all its objects can be garbage collected using `Window.release!`.
 
+Note that once `#release!` has been invoked for a control or window it cannot be reused. If `Window.release` is invoked on an open window the window will be closed.
+
 ```ruby
 load 'examples/example.rb'
 window = SKUI::Examples.show
