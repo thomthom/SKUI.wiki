@@ -2,6 +2,6 @@ SKUI is a GUI framework for SketchUp that let extension developers quickly creat
 
 ## Content
 
-* [Quick Overview](Quick-Overview)
-* [Embedding SKUI in Projects](Embedding-SKUI-in-Projects)
-* [Cleaning up Memory](Cleaning-up-Memory)
+* [Quick Overview](wiki/Quick-Overview)
+* [Embedding SKUI in Projects](wiki/Embedding-SKUI-in-Projects)
+* [Cleaning up Memory](wiki/Cleaning-up-Memory)
