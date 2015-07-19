@@ -26,6 +26,6 @@ Example source: [example.rb](https://github.com/thomthom/SKUI/blob/master/exampl
 
 It is possible to specify a custom theme, written in CSS. The theme can be changed at any time, even when the window is open.
 
-**Example:** `window.theme = SKUI::Winow::THEME_GRAPHITE`
+**Example:** `window.theme = SKUI::Window::THEME_GRAPHITE`
 
 ![](images/ExampleThemed.png)
